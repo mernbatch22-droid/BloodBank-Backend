@@ -4,7 +4,7 @@ const cors = require('cors');
 const DatabaseConnection = require("./configuration/Database.js")
 const authRoute = require("./routes/AuthRoute.js")
 const app = express()
-app.use(cors({ origin: "http://localhost:5173", credentials: true }));
+app.use(cors({ origin: "https://bloodbank-frontend1.onrender.com", credentials: true }));
 
 const port = process.env.PORT || 3000;
 const cookie = require("cookie-parser")
@@ -28,4 +28,5 @@ app.get("/", (req, res) => {
     res.json({
         message: "We are running"
     })
+
 })
